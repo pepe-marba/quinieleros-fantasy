@@ -1,0 +1,24 @@
+<section class="features">
+  <div class="features__container">
+    <div class="features__header">
+      <h2 class="features__title">Todo lo que necesitas para ganar</h2>
+      <p class="features__subtitle">
+        Herramientas profesionales diseñadas para llevar tu juego al siguiente nivel
+      </p>
+    </div>
+
+    <div class="features__grid">
+      @for (feature of features(); track feature.title) {
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg class="feature-card__icon-svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="feature.icon" />
+            </svg>
+          </div>
+          <h3 class="feature-card__title">{{ feature.title }}</h3>
+          <p class="feature-card__description">{{ feature.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

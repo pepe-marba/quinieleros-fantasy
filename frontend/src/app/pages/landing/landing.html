@@ -1,0 +1,21 @@
+<div class="landing-page">
+  <!-- Hero Section - Above the fold, loaded immediately -->
+  <app-hero-section />
+
+  <!-- Features Grid - Deferred until viewport -->
+  @defer (on viewport) {
+    <app-features-grid />
+  } @placeholder {
+    <app-skeleton-loader />
+  }
+
+  <!-- Social Proof - Deferred until viewport -->
+  @defer (on viewport) {
+    <app-social-proof />
+  } @placeholder {
+    <app-skeleton-loader />
+  }
+
+  <!-- CTA Section - Loaded immediately for conversion -->
+  <app-cta-section />
+</div>
