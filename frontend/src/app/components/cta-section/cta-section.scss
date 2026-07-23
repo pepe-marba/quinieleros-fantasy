@@ -1,0 +1,90 @@
+.cta {
+  padding: var(--space-24) var(--space-6);
+  background: var(--color-surface);
+  position: relative;
+
+  &__container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__content {
+    text-align: center;
+    background: var(--color-primary);
+    padding: var(--space-16);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+  }
+
+  &__title {
+    font-size: var(--text-5xl);
+    font-family: var(--font-heading);
+    margin-bottom: var(--space-4);
+    color: white;
+  }
+
+  &__description {
+    font-size: var(--text-xl);
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: var(--space-8);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  &__note {
+    font-size: var(--text-sm);
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0;
+  }
+}
+
+.btn--large {
+  padding: var(--space-5) var(--space-12);
+  font-size: var(--text-xl);
+}
+
+.cta .btn--primary {
+  background: white;
+  color: var(--color-primary);
+
+  &:hover {
+    background: #F5F5F5;
+    color: var(--color-primary);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cta {
+    padding: var(--space-16) var(--space-4);
+
+    &__content {
+      padding: var(--space-8);
+    }
+
+    &__title {
+      font-size: var(--text-3xl);
+    }
+
+    &__description {
+      font-size: var(--text-lg);
+    }
+  }
+
+  .btn--large {
+    width: 100%;
+    padding: var(--space-4) var(--space-8);
+    font-size: var(--text-lg);
+  }
+}
